@@ -1,0 +1,8 @@
+# portfolio-risk-analyzer/requirements.txt
+pandas==2.2.2
+numpy==1.26.4
+yfinance==0.2.40
+plotly==5.22.0
+streamlit==1.37.1
+scipy==1.13.1
+python-dotenv==1.0.1
